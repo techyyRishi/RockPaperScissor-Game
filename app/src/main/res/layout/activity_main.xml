@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="@drawable/rps_backg">
+
+    <TextView
+        android:id="@+id/tvSeriesInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Match: 1 / 10"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:paddingBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvUserScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Score: 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvCompScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Computer Score: 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingBottom="14dp"/>
+
+    <ImageView
+        android:id="@+id/imgPlayer"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/rock_n" />
+
+    <ImageView
+        android:id="@+id/imgComputer"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/rock_n" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Make your move!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:paddingTop="20dp" />
+
+    <LinearLayout
+        android:id="@+id/buttonLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="20dp">
+
+        <Button
+            android:id="@+id/btnRock"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:text="Rock" />
+
+        <Button
+            android:id="@+id/btnPaper"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:text="Paper"
+            android:layout_marginHorizontal="10dp"/>
+
+        <Button
+            android:id="@+id/btnScissor"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:text="Scissor" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Reset Game"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"
+        android:padding="12dp"
+        android:textSize="18sp"/>
+
+
+</LinearLayout>
